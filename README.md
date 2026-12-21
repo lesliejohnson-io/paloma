@@ -35,7 +35,3 @@ limiting beliefs — and prepares both client and coach for what's next.
 Next.js · Supabase · Anthropic API · Python · Vercel
 
 ---
-
-## Full Case Study
-
-[lesliejohnson.io/paloma-ai](https://lesliejohnson.io/paloma-ai)
