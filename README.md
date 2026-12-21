@@ -1,10 +1,5 @@
 # Paloma
 
-![Python](https://img.shields.io/badge/Python-3.11-blue)
-![Next.js](https://img.shields.io/badge/Next.js-14-black)
-![Anthropic](https://img.shields.io/badge/AI-Anthropic_API-teal)
-![Architecture](https://img.shields.io/badge/Architecture-RAG_Pipeline-purple)
-
 ## AI coaching companion for the space between sessions.
 
 Paloma helps coaching clients reflect, regulate, and sustain momentum 
